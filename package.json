@@ -62,7 +62,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.17.4",
+    "@arethetypeswrong/cli": "^0.18.5",
     "publint": "^0.3.12",
     "typescript": "^5.6.3"
   }
